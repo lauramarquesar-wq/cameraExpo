@@ -28,4 +28,5 @@ npx expo start
 
 ## Autor
 
-**Seu Nome Completo**
+Laura Marquesa de Arandas
+
